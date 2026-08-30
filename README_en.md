@@ -22,28 +22,28 @@
 ## Screenshot
 
 <div align="center">
-<img src="screenshot.png" width="500" alt="App screenshot"/>
+<img src="Screenshot.png" width="500" alt="App screenshot"/>
 </div>
 
 ---
 
 ## What is this
 
-A GUI application for **batch video compression** using hardware GPU encoders. It takes all videos from the Input folder, compresses them with the selected preset and saves results to Output. No command lines - just pick folders, pick a preset, press the button.
+A GUI application for **batch video compression** using hardware GPU encoders. It takes all videos from the Input folder, compresses them with the selected preset and saves results to Output. No command lines — just pick folders, pick a preset, press the button.
 
 ---
 
 ## Features
 
-- 🎬 **Batch processing** - all videos in a folder in one run
-- ⚡ **Hardware encoding** - NVIDIA NVENC, Intel QSV, AMD AMF
-- 🎛️ **13 presets** - HEVC and AV1, from light to heavy compression
-- 📦 **MKV / MOV / MP4** output
+- 🎬 **Batch processing** — all videos in a folder in one run
+- ⚡ **Hardware encoding** — NVIDIA NVENC, Intel QSV, AMD AMF
+- 🎛️ **13 presets** — HEVC and AV1, from light to heavy compression
+- 📦 **MKV / MOV / MP4** output — auto-switches to MKV when AV1 is selected (MOV never supports AV1, MP4 works with a compatibility warning)
 - 🌙 **Dark and light theme**
 - 🌍 **Russian and English** UI (auto-detected)
-- 📊 **Real-time progress** - speed, elapsed and remaining time
-- 📁 **Flexible folders** - any paths, protection from system directories; Input/Output are only created when you press Compress, if they don't already exist
-- 💾 **Result summary** - size before/after, total time
+- 📊 **Real-time progress** — fps, speed, elapsed and remaining time (updates every second)
+- 📁 **Flexible folders** — any paths, protection from system directories; Input/Output are only created when you press Compress, if they don't already exist
+- 💾 **Result summary** — size before/after, total time
 
 ---
 
@@ -53,7 +53,7 @@ A GUI application for **batch video compression** using hardware GPU encoders. I
 |--------|-----|-------|
 | **MKV** | ✅ | Universal container, recommended default for AV1 |
 | **MOV** | ❌ | Apple/QuickTime, convenient for editing (DaVinci Resolve, Premiere, Final Cut) |
-| **MP4** | ⚠️ | Works, but not every player/device supports it - default for non-AV1 codecs |
+| **MP4** | ⚠️ | Works, but not every player/device supports it — default for non-AV1 codecs |
 
 > Selecting an AV1 preset auto-switches the format to MKV; switching back to HEVC restores your previous choice.
 
@@ -77,7 +77,7 @@ A GUI application for **batch video compression** using hardware GPU encoders. I
 1. Download the latest release from **[Releases](../../releases/latest)**
 2. Run `VideoCompressor.exe`
 
-> **ffmpeg is already bundled** - nothing else to install.
+> **ffmpeg is already bundled** — nothing else to install.
 
 ### Building the .exe from source
 
@@ -89,7 +89,7 @@ build.bat
 
 The script installs PyInstaller automatically if it's missing, builds `VideoCompressor.exe` (`--onefile --windowed`, with the icon and `ffmpeg.exe` bundled in), and cleans up `build/`, `dist/`, and the `.spec` file afterward.
 
-**Before running it**, make sure `Compressor.ico` and `ffmpeg.exe` sit next to `compres_gui.py` - the script picks them up from the same folder. The finished `VideoCompressor.exe` lands in the project root.
+**Before running it**, make sure `Compressor.ico` and `ffmpeg.exe` sit next to `compres_gui.py` — the script picks them up from the same folder. The finished `VideoCompressor.exe` lands in the project root.
 
 ### Running from source
 
@@ -166,7 +166,7 @@ video-compressor/
 | Light ⭐ | 26 | Hardware encoding on AMD GPU |
 | Balanced | 32 | Smaller file |
 
-> ⚠️ AMD integrated graphics (APU) is NOT supported - discrete GPU only.
+> ⚠️ AMD integrated graphics (APU) is NOT supported — discrete GPU only.
 
 </details>
 
@@ -174,7 +174,7 @@ video-compressor/
 
 ## License
 
-MIT - do whatever you want, keep the author credit.
+MIT — do whatever you want, keep the author credit.
 
 ---
 
